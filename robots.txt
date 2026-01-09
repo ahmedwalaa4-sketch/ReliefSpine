@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://rainbow-pixie-2b677d.netlify.app/sitemap.xml
